@@ -1,4 +1,5 @@
 Hi, I'm Abdelaziz
+
 I'm a software developer who builds complete applications: web backends, mobile apps and games. Most of my work is in Python, Java, Dart and C#. I like building products that work well in both Arabic and English.
 
 Featured projects
