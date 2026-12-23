@@ -1,31 +1,46 @@
-Hi, I'm Abdelaziz
+# Hi, I'm Abdelaziz 👋
 
-I'm a software developer who builds complete applications: web backends, mobile apps and games. Most of my work is in Python, Java, Dart and C#. I like building products that work well in both Arabic and English.
+I build websites and mobile apps that work well in both **Arabic and English**, mostly with **Django** and **Flutter**. I'm a student at El Sewedy University of Technology in Cairo, and I take freelance work.
 
-Featured projects
-Garnell Restaurant
-A full-stack restaurant site with online ordering, table booking and a staff dashboard. It supports four languages, including right-to-left Arabic, and has two-step login and an AI waiter that recommends dishes from the live menu.
+📫 [Message me on LinkedIn](https://www.linkedin.com/in/abdelaziz-ali-a701862bb)
 
-Python Django JavaScript Google Gemini
+## Featured projects
 
-Tawsila
-A food delivery app with live order tracking, vouchers and an admin dashboard. Its Arabic and English voice assistant is designed for elderly users and people who find reading hard.
+### [Garnell Restaurant](https://github.com/20-abdelaziz/garnell-restaurant)
 
-Flutter Dart Firebase
+<a href="https://github.com/20-abdelaziz/garnell-restaurant"><img src="https://raw.githubusercontent.com/20-abdelaziz/garnell-restaurant/main/docs/home.png" width="600" alt="Garnell home page"></a>
 
-Vector Quest
-A 3D arcade game that teaches geometric transformations through four playable levels, with quizzes that generate new numbers for every game.
+A restaurant site with online ordering, table booking and a staff dashboard. It runs in four languages, including right-to-left Arabic, and has two-step login and an AI waiter that recommends dishes from the live menu.
 
-Unity 6 C# URP
+`Python` `Django` `JavaScript` `Google Gemini`
 
-More projects
-Project	What it is	Built with
-E-commerce Microservices	Catalog, cart, order and payment services that communicate over REST	FastAPI, Docker, Kubernetes
-Federation of Arab Engineers	Layered REST API for users, content, files and contact requests	Spring Boot, JPA, MySQL
-City Library	Console app for library members, books and borrowing	Java, OOP
-Tech stack
-Languages: Python, Java, Dart, C#, JavaScript, SQL
-Backend: Django, FastAPI, Spring Boot
-Mobile and games: Flutter, Unity
-Data: MySQL, SQLite, Firebase Firestore
-Tools: Docker, Kubernetes, Git, Maven, Postman
+### [ZakIQ](https://github.com/20-abdelaziz/zakiq)
+
+<a href="https://github.com/20-abdelaziz/zakiq"><img src="https://raw.githubusercontent.com/20-abdelaziz/zakiq/main/docs/screenshots/home.jpg" width="220" alt="ZakIQ home screen"> <img src="https://raw.githubusercontent.com/20-abdelaziz/zakiq/main/docs/screenshots/quiz.jpg" width="220" alt="ZakIQ quiz screen"></a>
+
+A quiz app with daily challenges, multiplayer rooms, leaderboards and voice control in English and Arabic. All scoring runs on the server, so players can't edit their own results.
+
+`Flutter` `Riverpod` `Firebase` `Cloud Functions`
+
+### [Tawsila](https://github.com/20-abdelaziz/Tawsila-food-delivery)
+
+<a href="https://github.com/20-abdelaziz/Tawsila-food-delivery"><img src="https://raw.githubusercontent.com/20-abdelaziz/Tawsila-food-delivery/main/docs/screenshots/02-home.jpg" width="220" alt="Tawsila home screen"> <img src="https://raw.githubusercontent.com/20-abdelaziz/Tawsila-food-delivery/main/docs/screenshots/06-order-tracking.jpg" width="220" alt="Tawsila order tracking"></a>
+
+A food delivery app with order status updates, vouchers and an admin dashboard. Its Arabic and English voice assistant is designed for elderly users and people who find reading hard.
+
+`Flutter` `Dart` `Firebase`
+
+## More projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Federation of Arab Engineers](https://github.com/20-abdelaziz/Federation-of-Arab-Engineers---Backend) | Bilingual website and management system with roles and file uploads | Spring Boot, MySQL, React |
+| [Vector Quest](https://github.com/20-abdelaziz/vector-quest) | 3D arcade game that teaches geometric transformations, built with Mohamed Tarek | Unity 6, C# |
+
+## Tech stack
+
+- **Languages:** Python, Dart, Java, C#, JavaScript, SQL
+- **Web:** Django, Spring Boot, React
+- **Mobile and games:** Flutter, Unity
+- **Data:** MySQL, SQLite, Firebase Firestore
+- **Tools:** Git, Maven, Postman
