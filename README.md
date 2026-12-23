@@ -40,7 +40,7 @@ A food delivery app with order status updates, vouchers and an admin dashboard. 
 
 <a href="https://github.com/20-abdelaziz/cineai-movie-recommender"><img src="https://raw.githubusercontent.com/20-abdelaziz/cineai-movie-recommender/main/docs/screenshots/home.jpg" width="600" alt="CineAI home page"></a>
 
-[▶ Watch the demo](https://github.com/20-abdelaziz/cineai-movie-recommender/blob/main/docs/demo.mp4)
+[▶ Watch the demo](https://github.com/20-abdelaziz/cineai-movie-recommender#readme)
 
 A movie recommender that turns films you love into instant suggestions and a weekly watch plan. It compares cosine similarity, rule-based filtering and a neural network that is trained in Python and runs in the browser.
 
