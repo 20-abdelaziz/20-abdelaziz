@@ -10,7 +10,7 @@ I build websites and mobile apps that work well in both **Arabic and English**, 
 
 <a href="https://github.com/20-abdelaziz/garnell-restaurant"><img src="https://raw.githubusercontent.com/20-abdelaziz/garnell-restaurant/main/docs/home.png" width="600" alt="Garnell home page"></a>
 
-[▶ Watch the demo](https://github.com/20-abdelaziz/garnell-restaurant/blob/main/docs/demo.mp4)
+[▶ Watch the demo](https://github.com/20-abdelaziz/garnell-restaurant#demo)
 
 A restaurant site with online ordering, table booking and a staff dashboard. It runs in four languages, including right-to-left Arabic, and has two-step login and an AI waiter that recommends dishes from the live menu.
 
@@ -20,7 +20,7 @@ A restaurant site with online ordering, table booking and a staff dashboard. It 
 
 <a href="https://github.com/20-abdelaziz/zakiq"><img src="https://raw.githubusercontent.com/20-abdelaziz/zakiq/main/docs/screenshots/home.jpg" width="220" alt="ZakIQ home screen"> <img src="https://raw.githubusercontent.com/20-abdelaziz/zakiq/main/docs/screenshots/quiz.jpg" width="220" alt="ZakIQ quiz screen"></a>
 
-[▶ Watch the demo](https://github.com/20-abdelaziz/zakiq/blob/main/docs/demo.mp4)
+[▶ Watch the demo](https://github.com/20-abdelaziz/zakiq#demo)
 
 A quiz app with daily challenges, multiplayer rooms, leaderboards and voice control in English and Arabic. All scoring runs on the server, so players can't edit their own results.
 
@@ -30,7 +30,7 @@ A quiz app with daily challenges, multiplayer rooms, leaderboards and voice cont
 
 <a href="https://github.com/20-abdelaziz/Tawsila-food-delivery"><img src="https://raw.githubusercontent.com/20-abdelaziz/Tawsila-food-delivery/main/docs/screenshots/02-home.jpg" width="220" alt="Tawsila home screen"> <img src="https://raw.githubusercontent.com/20-abdelaziz/Tawsila-food-delivery/main/docs/screenshots/06-order-tracking.jpg" width="220" alt="Tawsila order tracking"></a>
 
-[▶ Watch the demo](https://github.com/20-abdelaziz/Tawsila-food-delivery/blob/main/docs/demo.mp4)
+[▶ Watch the demo](https://github.com/20-abdelaziz/Tawsila-food-delivery#demo)
 
 A food delivery app with order status updates, vouchers and an admin dashboard. Its Arabic and English voice assistant is designed for elderly users and people who find reading hard.
 
